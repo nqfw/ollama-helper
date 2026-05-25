@@ -1,0 +1,124 @@
+{
+  "students": [
+    {
+      "user_id": "user_101",
+      "target": "Fullstack Dev",
+      "current_phase": "React Hooks",
+      "completed_topics": ["HTML", "CSS", "JS Basics"],
+      "pending_topics": ["Redux", "API Integration"],
+      "streak": 12
+    },
+    {
+      "user_id": "user_102",
+      "target": "Data Scientist",
+      "current_phase": "Python Pandas",
+      "completed_topics": ["Python Syntax", "NumPy"],
+      "pending_topics": ["Matplotlib", "Scikit-Learn"],
+      "streak": 3
+    },
+    {
+      "user_id": "user_103",
+      "target": "UI/UX Designer",
+      "current_phase": "Figma Prototyping",
+      "completed_topics": ["Color Theory", "Wireframing"],
+      "pending_topics": ["Auto Layout", "Design Systems"],
+      "streak": 8
+    },
+    {
+      "user_id": "user_104",
+      "target": "Backend Engineer",
+      "current_phase": "Node.js Express",
+      "completed_topics": ["HTTP Methods", "REST APIs"],
+      "pending_topics": ["Middleware", "Authentication"],
+      "streak": 20
+    },
+    {
+      "user_id": "user_105",
+      "target": "Frontend Developer",
+      "current_phase": "CSS Grid",
+      "completed_topics": ["HTML5", "Flexbox"],
+      "pending_topics": ["Responsive Design", "SASS"],
+      "streak": 6
+    },
+    {
+      "user_id": "user_106",
+      "target": "Mobile Developer",
+      "current_phase": "React Native",
+      "completed_topics": ["JavaScript", "Components"],
+      "pending_topics": ["Navigation", "State Management"],
+      "streak": 15
+    },
+    {
+      "user_id": "user_107",
+      "target": "Cybersecurity Analyst",
+      "current_phase": "Network Security",
+      "completed_topics": ["Linux Basics", "Bash"],
+      "pending_topics": ["Firewalls", "Penetration Testing"],
+      "streak": 4
+    },
+    {
+      "user_id": "user_108",
+      "target": "DevOps Engineer",
+      "current_phase": "Docker",
+      "completed_topics": ["Git", "CI/CD Pipelines"],
+      "pending_topics": ["Kubernetes", "AWS"],
+      "streak": 9
+    },
+    {
+      "user_id": "user_109",
+      "target": "Fullstack Dev",
+      "current_phase": "Database Design",
+      "completed_topics": ["SQL Basics", "Normalization"],
+      "pending_topics": ["NoSQL", "Transactions"],
+      "streak": 2
+    },
+    {
+      "user_id": "user_110",
+      "target": "Game Developer",
+      "current_phase": "C# Unity",
+      "completed_topics": ["C# Fundamentals", "Game Loop"],
+      "pending_topics": ["Physics Engine", "Shaders"],
+      "streak": 7
+    },
+    {
+      "user_id": "user_111",
+      "target": "Frontend Developer",
+      "current_phase": "TypeScript",
+      "completed_topics": ["JavaScript", "ES6+"],
+      "pending_topics": ["Interfaces", "Generics"],
+      "streak": 11
+    },
+    {
+      "user_id": "user_112",
+      "target": "Data Analyst",
+      "current_phase": "SQL Advanced",
+      "completed_topics": ["Excel", "Data Cleaning"],
+      "pending_topics": ["Tableau", "PowerBI"],
+      "streak": 5
+    },
+    {
+      "user_id": "user_113",
+      "target": "Cloud Architect",
+      "current_phase": "AWS Lambda",
+      "completed_topics": ["Cloud Fundamentals", "S3"],
+      "pending_topics": ["IAM", "CloudFront"],
+      "streak": 1
+    },
+    {
+      "user_id": "user_114",
+      "target": "Frontend Developer",
+      "current_phase": "Testing",
+      "completed_topics": ["React", "Hooks"],
+      "pending_topics": ["Jest", "Cypress"],
+      "streak": 14
+    },
+    {
+      "user_id": "user_115",
+      "target": "Backend Engineer",
+      "current_phase": "Go Language",
+      "completed_topics": ["Algorithms", "Data Structures"],
+      "pending_topics": ["Concurrency", "Microservices"],
+      "streak": 18
+    }
+  ]
+}
